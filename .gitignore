@@ -1,0 +1,15 @@
+/target/
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+*.key
+*.tsv
+*.tmp
+/logs/
+/plugins/
+/config.yml
+/reasons.yml
+.DS_Store

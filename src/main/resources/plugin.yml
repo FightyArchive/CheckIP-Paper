@@ -1,0 +1,69 @@
+name: CheckIP
+version: '${project.version}'
+main: de.checkip.CheckIpPlugin
+api-version: '1.21'
+softdepend: [Vault, LiteBans]
+description: Kontovergleich, Profilbanns, Chat-Mutes und Teamprotokolle
+commands:
+  checkip:
+    description: Zeigt verknüpfte Accounts (gleiche IP), Banns und VPN/Proxy-Status eines Spielers
+    usage: /<command> <Spielername> | reasons | ban | unban | mute | unmute | money log | cmd log | import | reload
+  ban:
+    description: Sperrt ein Spielerprofil für eine Dauer oder dauerhaft
+    usage: /<command> <Spieler> <Dauer|perm> [Grund]
+    permission: checkip.ban
+  unban:
+    description: Hebt einen Bann auf der Paper-Bannliste auf
+    usage: /<command> <Spieler>
+    permission: checkip.unban
+  mute:
+    description: Sperrt Chat und Nachrichtenbefehle
+    usage: /<command> <Spieler> <Dauer|perm> [Grund]
+    permission: checkip.mute
+  unmute:
+    description: Hebt einen CheckIP-Mute auf
+    usage: /<command> <Spieler>
+    permission: checkip.unmute
+  moneylog:
+    description: Zeigt die Geld-Bewegungen eines Spielers
+    usage: /<command> <Spielername> [Seite]
+  cmdlog:
+    description: Zeigt die letzten Befehle eines Spielers
+    usage: /<command> <Spielername> [Seite]
+  massban:
+    description: Zeigt Accounts mit gemeinsamer IP und bannt sie nach Bestätigung
+    usage: /<command> <Spielername> | /<command> confirm
+permissions:
+  checkip.reasons.edit:
+    description: Vorlagen für Banns und Mutes im Spiel bearbeiten
+    default: op
+  checkip.use:
+    description: /checkip benutzen
+    default: op
+  checkip.ban:
+    description: Spieler auf der Paper-Bannliste sperren
+    default: op
+  checkip.unban:
+    description: Spieler auf der Paper-Bannliste entsperren
+    default: op
+  checkip.mute:
+    description: Spieler stummschalten
+    default: op
+  checkip.unmute:
+    description: Spieler wieder freischalten
+    default: op
+  checkip.admin:
+    description: /checkip import und /checkip reload
+    default: op
+  checkip.notify:
+    description: Meldung erhalten, wenn ein Spieler mit VPN/Proxy joint
+    default: op
+  checkip.moneylog:
+    description: /moneylog benutzen
+    default: op
+  checkip.cmdlog:
+    description: /cmdlog benutzen
+    default: op
+  checkip.massban:
+    description: /massban benutzen
+    default: op

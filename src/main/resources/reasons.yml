@@ -1,0 +1,24 @@
+# Vorlage je Kürzel. Im Spiel mit /checkip reasons set bearbeiten.
+ban:
+  hacking: {duration: 30d, text: "Verwendung unerlaubter Spielhilfen"}
+  xray: {duration: 14d, text: "Erze mit X-Ray gesucht"}
+  autoclicker: {duration: 7d, text: "Unerlaubter Autoklicker"}
+  griefing: {duration: 7d, text: "Fremde Bauwerke absichtlich beschädigt"}
+  diebstahl: {duration: 3d, text: "Diebstahl von Gegenständen"}
+  scamming: {duration: 7d, text: "Betrug beim Handel"}
+  duping: {duration: 30d, text: "Gegenstände unerlaubt vervielfältigt"}
+  bugusing: {duration: 7d, text: "Spielfehler zum eigenen Vorteil ausgenutzt"}
+  teaming: {duration: 1d, text: "Unerlaubte Teamarbeit im Solo-Modus"}
+  spawnkill: {duration: 12h, text: "Wiederholtes Töten am Spawn"}
+  bannumgehung: {duration: 30d, text: "Umgehung einer aktiven Serversperre"}
+mute:
+  spam: {duration: 30m, text: "Wiederholte Nachrichten im Chat"}
+  caps: {duration: 10m, text: "Übermäßige Großschreibung"}
+  beleidigung: {duration: 2h, text: "Beleidigung anderer Spieler"}
+  provokation: {duration: 30m, text: "Gezielte Provokation"}
+  werbung: {duration: 1d, text: "Unerlaubte Werbung"}
+  diskriminierung: {duration: 7d, text: "Diskriminierende Äußerungen"}
+  drohung: {duration: 3d, text: "Bedrohung anderer Spieler"}
+  belaestigung: {duration: 12h, text: "Wiederholte Belästigung"}
+  daten: {duration: 7d, text: "Weitergabe privater Informationen"}
+  impersonation: {duration: 1d, text: "Als Teammitglied ausgegeben"}
